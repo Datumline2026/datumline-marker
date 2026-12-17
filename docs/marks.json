@@ -1,6 +1,6 @@
 {
   "schema": "datumline.marks/v0.3-rc",
-  "generated_at": "2026-12-16T17:23:16.626847+00:00",
+  "generated_at": "2026-12-17T13:24:53.128379+00:00",
   "methodology": "v0.3-rc PROVISIONAL - layer derivation not locked",
   "cohort_size": 12,
   "rated": 11,
@@ -43,12 +43,12 @@
         {
           "source_url": "https://registry.npmjs.org/@modelcontextprotocol/server-filesystem",
           "artifact_hash": "6233f25deb56be90e31b786a9775bb01eaca2edb6751b5af59b647596ecfa3e7",
-          "retrieved_at": "2026-12-16T17:23:16.684408+00:00"
+          "retrieved_at": "2026-12-17T13:24:53.178592+00:00"
         }
       ],
       "observations": {
-        "age_days": 754,
-        "idle_days": 5,
+        "age_days": 755,
+        "idle_days": 6,
         "releases": 29,
         "maintainers": 6,
         "dependencies": 5,
@@ -56,9 +56,9 @@
         "has_license": true,
         "has_bugs_url": true,
         "deprecated": false,
-        "releases_per_year": 14.04
+        "releases_per_year": 14.02
       },
-      "as_of": "2026-12-16T17:23:16.626847+00:00"
+      "as_of": "2026-12-17T13:24:53.128379+00:00"
     },
     {
       "entity_id": "@modelcontextprotocol/server-memory",
@@ -97,12 +97,12 @@
         {
           "source_url": "https://registry.npmjs.org/@modelcontextprotocol/server-memory",
           "artifact_hash": "1bb4a07d2d9054b804677c44b1e1208eea2b2bae4334ff472f7a0f68a849b1b7",
-          "retrieved_at": "2026-12-16T17:23:16.787512+00:00"
+          "retrieved_at": "2026-12-17T13:24:53.221132+00:00"
         }
       ],
       "observations": {
-        "age_days": 754,
-        "idle_days": 11,
+        "age_days": 755,
+        "idle_days": 12,
         "releases": 22,
         "maintainers": 6,
         "dependencies": 3,
@@ -110,9 +110,9 @@
         "has_license": true,
         "has_bugs_url": true,
         "deprecated": false,
-        "releases_per_year": 10.65
+        "releases_per_year": 10.64
       },
-      "as_of": "2026-12-16T17:23:16.626847+00:00"
+      "as_of": "2026-12-17T13:24:53.128379+00:00"
     },
     {
       "entity_id": "@modelcontextprotocol/server-sequential-thinking",
@@ -151,12 +151,12 @@
         {
           "source_url": "https://registry.npmjs.org/@modelcontextprotocol/server-sequential-thinking",
           "artifact_hash": "2aca2596f03016a4e3b203a78185e65aabedb8d854d865e6abf1f623fe64fb6b",
-          "retrieved_at": "2026-12-16T17:23:16.827812+00:00"
+          "retrieved_at": "2026-12-17T13:24:53.270382+00:00"
         }
       ],
       "observations": {
         "age_days": 743,
-        "idle_days": 11,
+        "idle_days": 12,
         "releases": 14,
         "maintainers": 6,
         "dependencies": 4,
@@ -166,7 +166,7 @@
         "deprecated": false,
         "releases_per_year": 6.88
       },
-      "as_of": "2026-12-16T17:23:16.626847+00:00"
+      "as_of": "2026-12-17T13:24:53.128379+00:00"
     },
     {
       "entity_id": "@modelcontextprotocol/server-pdf",
@@ -176,27 +176,27 @@
         "mutation": 4.0,
         "conduct": 2.0,
         "implementation": 3.0,
-        "stewardship": 2.0
+        "stewardship": 1.5
       },
       "vectors": {
         "W-A": {
           "label": "x402-inherited control",
-          "raw_score": 2.45,
-          "capped_score": 2.45,
+          "raw_score": 2.35,
+          "capped_score": 2.35,
           "grade": "DL-2",
           "applied_caps": []
         },
         "W-B": {
           "label": "incident-informed",
-          "raw_score": 2.25,
-          "capped_score": 2.25,
+          "raw_score": 2.125,
+          "capped_score": 2.125,
           "grade": "DL-2",
           "applied_caps": []
         },
         "W-C": {
           "label": "clean-sheet locked v0.3",
-          "raw_score": 2.5,
-          "capped_score": 2.5,
+          "raw_score": 2.45,
+          "capped_score": 2.45,
           "grade": "DL-2",
           "applied_caps": []
         }
@@ -204,23 +204,23 @@
       "evidence": [
         {
           "source_url": "https://registry.npmjs.org/@modelcontextprotocol/server-pdf",
-          "artifact_hash": "39408226b0b69c746e2e4f41e7a62ff4dbba76aa4ebe93ae465d6d0afb3493af",
-          "retrieved_at": "2026-12-16T17:23:16.869668+00:00"
+          "artifact_hash": "789741d230a6556ad59abb2321e03c21597f1f22897b6bb31db412bb388245cd",
+          "retrieved_at": "2026-12-17T13:24:53.306414+00:00"
         }
       ],
       "observations": {
-        "age_days": 334,
-        "idle_days": 50,
-        "releases": 28,
+        "age_days": 335,
+        "idle_days": 0,
+        "releases": 29,
         "maintainers": 6,
         "dependencies": 10,
         "has_repository": true,
         "has_license": true,
         "has_bugs_url": true,
         "deprecated": false,
-        "releases_per_year": 30.6
+        "releases_per_year": 31.6
       },
-      "as_of": "2026-12-16T17:23:16.626847+00:00"
+      "as_of": "2026-12-17T13:24:53.128379+00:00"
     },
     {
       "entity_id": "@hisma/server-puppeteer",
@@ -259,12 +259,12 @@
         {
           "source_url": "https://registry.npmjs.org/@hisma/server-puppeteer",
           "artifact_hash": "554e4784b0d3e87114a36ca3a6bbb3fec099d8c983767f9e125084eb62af3da9",
-          "retrieved_at": "2026-12-16T17:23:17.178050+00:00"
+          "retrieved_at": "2026-12-17T13:24:53.663196+00:00"
         }
       ],
       "observations": {
-        "age_days": 536,
-        "idle_days": 536,
+        "age_days": 537,
+        "idle_days": 537,
         "releases": 3,
         "maintainers": 1,
         "dependencies": 2,
@@ -274,7 +274,7 @@
         "deprecated": false,
         "releases_per_year": 2.04
       },
-      "as_of": "2026-12-16T17:23:16.626847+00:00"
+      "as_of": "2026-12-17T13:24:53.128379+00:00"
     },
     {
       "entity_id": "puppeteer-mcp-server",
@@ -313,12 +313,12 @@
         {
           "source_url": "https://registry.npmjs.org/puppeteer-mcp-server",
           "artifact_hash": "b6510a5b52a2cbf718e00f1836b5e9a0d810ab440b49f045e09da51db52a0e5b",
-          "retrieved_at": "2026-12-16T17:23:17.258701+00:00"
+          "retrieved_at": "2026-12-17T13:24:53.704394+00:00"
         }
       ],
       "observations": {
         "age_days": 654,
-        "idle_days": 642,
+        "idle_days": 643,
         "releases": 3,
         "maintainers": 1,
         "dependencies": 4,
@@ -328,7 +328,7 @@
         "deprecated": false,
         "releases_per_year": 1.67
       },
-      "as_of": "2026-12-16T17:23:16.626847+00:00"
+      "as_of": "2026-12-17T13:24:53.128379+00:00"
     },
     {
       "entity_id": "@modelcontextprotocol/server",
@@ -367,7 +367,7 @@
         {
           "source_url": "https://registry.npmjs.org/@modelcontextprotocol/server",
           "artifact_hash": "c2bd7687679b5db8e608e5510e644ae105d8db884825a0c41f66db911a8644b2",
-          "retrieved_at": "2026-12-16T17:23:17.303598+00:00"
+          "retrieved_at": "2026-12-17T13:24:53.737502+00:00"
         }
       ],
       "observations": {
@@ -382,7 +382,7 @@
         "deprecated": false,
         "releases_per_year": 22.55
       },
-      "as_of": "2026-12-16T17:23:16.626847+00:00"
+      "as_of": "2026-12-17T13:24:53.128379+00:00"
     },
     {
       "entity_id": "@modelcontextprotocol/server-everything",
@@ -421,12 +421,12 @@
         {
           "source_url": "https://registry.npmjs.org/@modelcontextprotocol/server-everything",
           "artifact_hash": "ae54d35af9c8e528615947f54cbaf5f8954179ae31fd383852878b50b547378a",
-          "retrieved_at": "2026-12-16T17:23:17.379879+00:00"
+          "retrieved_at": "2026-12-17T13:24:53.848710+00:00"
         }
       ],
       "observations": {
         "age_days": 757,
-        "idle_days": 11,
+        "idle_days": 12,
         "releases": 37,
         "maintainers": 6,
         "dependencies": 6,
@@ -436,7 +436,7 @@
         "deprecated": false,
         "releases_per_year": 17.84
       },
-      "as_of": "2026-12-16T17:23:16.626847+00:00"
+      "as_of": "2026-12-17T13:24:53.128379+00:00"
     },
     {
       "entity_id": "enhanced-postgres-mcp-server",
@@ -446,12 +446,12 @@
         {
           "source_url": "https://registry.npmjs.org/enhanced-postgres-mcp-server",
           "artifact_hash": "19311970198f3af53f65790ec87d0f4f590f5f02ca5bd4c8b0eebe6a53fd6369",
-          "retrieved_at": "2026-12-16T17:23:17.512975+00:00"
+          "retrieved_at": "2026-12-17T13:24:53.957613+00:00"
         }
       ],
       "observations": {
-        "age_days": 515,
-        "idle_days": 515,
+        "age_days": 516,
+        "idle_days": 516,
         "releases": 2,
         "maintainers": 1,
         "dependencies": 2,
@@ -459,9 +459,9 @@
         "has_license": true,
         "has_bugs_url": true,
         "deprecated": false,
-        "releases_per_year": 1.42
+        "releases_per_year": 1.41
       },
-      "as_of": "2026-12-16T17:23:16.626847+00:00"
+      "as_of": "2026-12-17T13:24:53.128379+00:00"
     },
     {
       "entity_id": "figma-mcp",
@@ -500,12 +500,12 @@
         {
           "source_url": "https://registry.npmjs.org/figma-mcp",
           "artifact_hash": "7fdc73a0d53b2340349c37318ac2bfdb9a09f51d99e5fb5e85571823e61dff71",
-          "retrieved_at": "2026-12-16T17:23:17.595442+00:00"
+          "retrieved_at": "2026-12-17T13:24:53.979925+00:00"
         }
       ],
       "observations": {
-        "age_days": 740,
-        "idle_days": 590,
+        "age_days": 741,
+        "idle_days": 591,
         "releases": 5,
         "maintainers": 1,
         "dependencies": 2,
@@ -513,9 +513,9 @@
         "has_license": false,
         "has_bugs_url": false,
         "deprecated": false,
-        "releases_per_year": 2.47
+        "releases_per_year": 2.46
       },
-      "as_of": "2026-12-16T17:23:16.626847+00:00"
+      "as_of": "2026-12-17T13:24:53.128379+00:00"
     },
     {
       "entity_id": "ref-tools-mcp",
@@ -554,11 +554,11 @@
         {
           "source_url": "https://registry.npmjs.org/ref-tools-mcp",
           "artifact_hash": "7bf6a34231cdac798097ff931b81069976d4c44dfa3c2e429140b9059d757bc1",
-          "retrieved_at": "2026-12-16T17:23:17.681910+00:00"
+          "retrieved_at": "2026-12-17T13:24:54.000627+00:00"
         }
       ],
       "observations": {
-        "age_days": 653,
+        "age_days": 654,
         "idle_days": 407,
         "releases": 20,
         "maintainers": 1,
@@ -567,9 +567,9 @@
         "has_license": false,
         "has_bugs_url": false,
         "deprecated": false,
-        "releases_per_year": 11.18
+        "releases_per_year": 11.16
       },
-      "as_of": "2026-12-16T17:23:16.626847+00:00"
+      "as_of": "2026-12-17T13:24:53.128379+00:00"
     },
     {
       "entity_id": "@jsonresume/mcp",
@@ -608,12 +608,12 @@
         {
           "source_url": "https://registry.npmjs.org/@jsonresume/mcp",
           "artifact_hash": "1313bf6b8aaf985ff0f43526b864879e5aa01509f3ab9e99146245a3fb682749",
-          "retrieved_at": "2026-12-16T17:23:17.938561+00:00"
+          "retrieved_at": "2026-12-17T13:24:54.282813+00:00"
         }
       ],
       "observations": {
         "age_days": 652,
-        "idle_days": 623,
+        "idle_days": 624,
         "releases": 8,
         "maintainers": 3,
         "dependencies": 5,
@@ -623,7 +623,7 @@
         "deprecated": false,
         "releases_per_year": 4.48
       },
-      "as_of": "2026-12-16T17:23:16.626847+00:00"
+      "as_of": "2026-12-17T13:24:53.128379+00:00"
     }
   ]
 }
